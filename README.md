@@ -1,4 +1,4 @@
 # Lume Higienização — Landing Page
 
 Site institucional e agendamento via WhatsApp da **Lume Higienização** (`@lumehigienizacao.br`).
-Pronto para hospedagem estática na Vercel.
+A pasta `imagens/` inclui todo o banco de fotos reais do projeto prontas para uso no site ou redes sociais.
